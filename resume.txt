@@ -1,0 +1,68 @@
+Osvaldo Gonzalez | Software Engineer 
+Romeoville, IL | +1 (779) 875-4656 | gonzalezrosvaldo@gmail.com | linkedin.com/in/osvgonzalez/ 
+Professional Summary 
+Results-driven Software Engineer with 5+ years of experience in database development, business intelligence solutions, and 
+full-stack development. Proven expertise in SQL programming, CI/CD pipeline management, and cross-functional collaboration. 
+Experienced in developing custom reporting solutions and data visualization systems for enterprise clients. 
+Community Brands, Westmont, IL 
+Staff Engineer (R&D) 
+07/2021 – 12/2024 - 
+Architected and deployed scalable cloud-native systems using AWS, Python, and modern infrastructure 
+patterns, serving enterprise clients with high-availability requirements - - - - - 
+Implemented comprehensive CI/CD pipelines using CircleCI and infrastructure-as-code principles, enabling 
+automated testing, deployment, and monitoring across multiple environments 
+Built customer-centric features using Python, Java, and React, collaborating with product management, QA, 
+and DevOps teams to deliver end-to-end solutions from requirements to production 
+Designed and implemented RESTful APIs enabling seamless cross-platform data integration, including user 
+authentication, data synchronization, and third-party service integration (Twilio, Apple Pay, Google Pay) 
+Led 24-hour development cycle with distributed team across time zones to deliver two-factor authentication 
+system, demonstrating ability to navigate ambiguity and deliver under pressure 
+Managed database migrations to MariaDB and optimized system performance through efficient data 
+modeling and query optimization 
+Full Stack Engineer (DevOps) 
+10/2019 – 07/2021 - 
+Collaborated with cross-functional teams using Agile/Scrum methodologies to deliver product updates and 
+bug fixes using Java, JavaScript, SQL, and modern frameworks - - - 
+Built custom APIs and SSO solutions enabling seamless data sharing across multiple platforms, translating 
+business requirements into scalable technical solutions 
+Created optimized SQL queries and data visualization dashboards, improving system performance and user 
+experience 
+Resolved critical vulnerabilities (XSS, injection attacks) identified through automated security scanning 
+(BlackDuck), ensuring robust, production-ready code 
+Real Business Solutions, Orland Park, IL 
+Junior Engineer 
+08/2017 – 09/2019 - 
+Developed custom automation tools in C# and Python for W-2 and 1099 processing, reducing manual errors - 
+Built and maintained C# applications for payroll software serving small businesses - Implemented data 
+validation and business logic in .NET applications - Worked with SQL databases to optimize queries and 
+ensure data integrity 
+Webfoot Technologies, Lemont, IL 
+Software Engineering Intern 
+05/2015 – 08/2016 - 
+Collaborated with game developers using custom C and C++ libraries for Nintendo game development 
+Skills 
+Programming Languages: Python, C#, Java, JavaScript, C++ (familiar), SQL, HTML/CSS 
+Cloud & DevOps: AWS, CI/CD pipelines (CircleCI), Git, Docker, SSH, automated testing, Agile/Scrum 
+Frameworks & Tools: React, Flask, jQuery, Bootstrap, TailwindCSS, RESTful APIs, Postman 
+Development Practices: Unit/integration testing, code reviews, Selenium, version control (Git, BitBucket) 
+Security & Monitoring: BlackDuck, vulnerability scanning, Auth0, secure coding practices, logging/instrumentation 
+Databases: SQL, MySQL, MariaDB, query optimization 
+Collaboration Tools: Jira, Agile methodologies, cross-functional team coordination 
+AI/ML Interest: Familiar with leveraging AI tools for development productivity 
+Education | Lewis University 
+Bachelor of Science in Computer Science | 08/2012 – 12/2016 
+Personal Projects 
+AI-Powered Fitness Web Application - - - - - 
+Built full-stack web app using Python/Flask backend and React frontend with intelligent workout 
+recommendations 
+Implemented algorithm-driven insights analyzing user workout patterns to provide personalized exercise 
+suggestions based on goals and training history 
+Deployed cloud-native architecture using Docker, MySQL/MariaDB with automated testing and deployment 
+pipelines 
+Created responsive, cross-device experience with modern UI frameworks (TailwindCSS) 
+Integrated data analytics to track user progress and provide actionable fitness metrics 
+Unity Mobile Game - - - - 
+Developed 2D endless runner game in C# using Unity engine, deployed to Google Play Store 
+Optimized performance for multiple device configurations and low-end hardware 
+Implemented game logic, physics systems, and user progression features 
+Gained experience in gaming platforms, performance optimization, and user engagement 
