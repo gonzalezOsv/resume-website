@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ data.name }} - Featured Projects & Portfolio">
+    <title>Projects - {{ data.name }}</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/projects.css') }}">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="/">{{ data.name }}</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="/#home" class="nav-link">Home</a>
+                <a href="/#about" class="nav-link">About</a>
+                <a href="/#experience" class="nav-link">Experience</a>
+                <a href="/#skills" class="nav-link">Skills</a>
+                <a href="/projects" class="nav-link active">Projects</a>
+                <a href="/#contact" class="nav-link">Contact</a>
+                <a href="/download-resume" class="nav-link download-btn">
+                    <i class="fas fa-download"></i> Resume
+                </a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Projects Hero -->
+    <section class="projects-hero">
+        <div class="container">
+            <div class="projects-hero-content">
+                <h1 class="projects-hero-title">
+                    <span class="gradient-text">Featured Projects</span>
+                </h1>
+                <p class="projects-hero-subtitle">
+                    A showcase of my recent work and technical expertise
+                </p>
+                <div class="breadcrumb">
+                    <a href="/"><i class="fas fa-home"></i> Home</a>
+                    <span>/</span>
+                    <span>Projects</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project: RepJournal -->
+    <section class="project-detail">
+        <div class="container">
+            <div class="project-detail-header">
+                <div class="project-detail-title">
+                    <h2>RepJournal - AI Fitness Tracking Web App</h2>
+                    <div class="project-tags">
+                        <span class="tag-featured">Featured Project</span>
+                        <span class="tag-status">Active Development</span>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/osvgonzalez" target="_blank" class="project-btn">
+                        <i class="fab fa-github"></i> View Code
+                    </a>
+                    <a href="#" class="project-btn project-btn-primary">
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-overview">
+                <div class="project-description">
+                    <h3><i class="fas fa-info-circle"></i> Project Overview</h3>
+                    <p>
+                        RepJournal is a comprehensive fitness tracking web application that combines modern web technologies 
+                        with artificial intelligence to provide personalized workout recommendations. The application helps 
+                        users track their fitness journey, analyze workout patterns, and receive intelligent exercise suggestions 
+                        tailored to their goals.
+                    </p>
+                    <p>
+                        Built with a Python/Flask backend and React frontend, RepJournal demonstrates full-stack development 
+                        capabilities, RESTful API design, and machine learning integration.
+                    </p>
+                </div>
+
+                <div class="project-tech-stack">
+                    <h3><i class="fas fa-code"></i> Technology Stack</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-flask"></i>
+                            <span>Flask</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-brain"></i>
+                            <span>ML Algorithms</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>TailwindCSS</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-server"></i>
+                            <span>RESTful API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-features">
+                <h3><i class="fas fa-star"></i> Key Features</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Workout Tracking</h4>
+                        <p>Comprehensive exercise logging with sets, reps, and weight tracking</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h4>AI Recommendations</h4>
+                        <p>Machine learning-powered personalized workout suggestions</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h4>Analytics Dashboard</h4>
+                        <p>Visual insights into progress and performance trends</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>User Management</h4>
+                        <p>Secure authentication and personalized user profiles</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Screenshots -->
+            <div class="project-gallery">
+                <h3><i class="fas fa-images"></i> Project Screenshots</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="{{ url_for('static', filename='projects/repJournal_main.png') }}" 
+                             alt="RepJournal Main Interface" 
+                             class="gallery-image"
+                             onclick="openImageModal(this)">
+                        <div class="gallery-caption">
+                            <i class="fas fa-desktop"></i>
+                            <span>Main Dashboard</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="{{ url_for('static', filename='projects/repJournal_homePage.png') }}" 
+                             alt="RepJournal Home Page" 
+                             class="gallery-image"
+                             onclick="openImageModal(this)">
+                        <div class="gallery-caption">
+                            <i class="fas fa-home"></i>
+                            <span>Home Page</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="{{ url_for('static', filename='projects/repJournal_create.png') }}" 
+                             alt="RepJournal Create Workout" 
+                             class="gallery-image"
+                             onclick="openImageModal(this)">
+                        <div class="gallery-caption">
+                            <i class="fas fa-plus-circle"></i>
+                            <span>Create Workout</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Impact -->
+            <div class="project-impact">
+                <h3><i class="fas fa-trophy"></i> Impact & Results</h3>
+                <div class="impact-stats">
+                    <div class="impact-stat">
+                        <div class="stat-value">40%</div>
+                        <div class="stat-label">Improved User Engagement</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="stat-value">1000+</div>
+                        <div class="stat-label">Workout Sessions Tracked</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="stat-value">100%</div>
+                        <div class="stat-label">Responsive Design</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project: Mobile Game (Placeholder for Future Images) -->
+    <section class="project-detail project-detail-alt">
+        <div class="container">
+            <div class="project-detail-header">
+                <div class="project-detail-title">
+                    <h2>Unity Mobile Game - Endless Runner</h2>
+                    <div class="project-tags">
+                        <span class="tag-featured">Published</span>
+                        <span class="tag-status">Google Play Store</span>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/osvgonzalez" target="_blank" class="project-btn">
+                        <i class="fab fa-github"></i> View Code
+                    </a>
+                    <a href="#" class="project-btn project-btn-primary">
+                        <i class="fab fa-google-play"></i> Play Store
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-overview">
+                <div class="project-description">
+                    <h3><i class="fas fa-info-circle"></i> Project Overview</h3>
+                    <p>
+                        A high-performance 2D endless runner game developed in C# using Unity engine. Successfully deployed 
+                        to Google Play Store with over 1000+ downloads. The game features smooth animations, dynamic difficulty 
+                        scaling, and optimized performance for various device configurations.
+                    </p>
+                </div>
+
+                <div class="project-tech-stack">
+                    <h3><i class="fas fa-code"></i> Technology Stack</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-hashtag"></i>
+                            <span>C#</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-unity"></i>
+                            <span>Unity Engine</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-android"></i>
+                            <span>Android</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Performance Optimization</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Placeholder for Mobile Game Screenshots -->
+            <div class="project-gallery">
+                <h3><i class="fas fa-images"></i> Screenshots (Coming Soon)</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item placeholder-item">
+                        <div class="placeholder-content">
+                            <i class="fas fa-image"></i>
+                            <p>Screenshots Coming Soon</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item placeholder-item">
+                        <div class="placeholder-content">
+                            <i class="fas fa-image"></i>
+                            <p>Screenshots Coming Soon</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item placeholder-item">
+                        <div class="placeholder-content">
+                            <i class="fas fa-image"></i>
+                            <p>Screenshots Coming Soon</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Impact -->
+            <div class="project-impact">
+                <h3><i class="fas fa-trophy"></i> Impact & Results</h3>
+                <div class="impact-stats">
+                    <div class="impact-stat">
+                        <div class="stat-value">1000+</div>
+                        <div class="stat-label">Downloads</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="stat-value">60 FPS</div>
+                        <div class="stat-label">On Budget Devices</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="stat-value">4.5★</div>
+                        <div class="stat-label">Average Rating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Interested in Working Together?</h2>
+                <p>Let's build something amazing! I'm always open to discussing new projects and opportunities.</p>
+                <div class="cta-buttons">
+                    <a href="/#contact" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Get In Touch
+                    </a>
+                    <a href="/" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Back to Home
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="image-modal" onclick="closeImageModal()">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="modalCaption"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 {{ data.name }}. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="{{ data.linkedin }}" target="_blank" rel="noopener">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="{{ data.github }}" target="_blank" rel="noopener">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:{{ data.email }}">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/projects.js') }}"></script>
+</body>
+</html>
+

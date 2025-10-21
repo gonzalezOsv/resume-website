@@ -46,7 +46,7 @@
                 <a href="#about" class="nav-link">About</a>
                 <a href="#experience" class="nav-link">Experience</a>
                 <a href="#skills" class="nav-link">Skills</a>
-                <a href="#projects" class="nav-link">Projects</a>
+                <a href="/projects" class="nav-link">Projects</a>
                 <a href="#contact" class="nav-link">Contact</a>
                 <a href="/download-resume" class="nav-link download-btn">
                     <i class="fas fa-download"></i> Resume
@@ -74,7 +74,7 @@
                         <a href="#contact" class="btn btn-primary">
                             <i class="fas fa-envelope"></i> Get In Touch
                         </a>
-                        <a href="#projects" class="btn btn-secondary">
+                        <a href="/projects" class="btn btn-secondary">
                             <i class="fas fa-code"></i> View Projects
                         </a>
                     </div>
@@ -115,7 +115,7 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">About Me</h2>
-                <p class="section-subtitle">Get to know me better</p>
+                <p class="section-subtitle"><i class="fas fa-user-circle"></i> Get to know me better</p>
             </div>
             <div class="about-content">
                 <div class="about-text">
@@ -145,7 +145,7 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">Work Experience</h2>
-                <p class="section-subtitle">My professional journey</p>
+                <p class="section-subtitle"><i class="fas fa-briefcase"></i> My professional journey</p>
             </div>
             <div class="timeline">
                 {% for job in data.experience %}
@@ -182,52 +182,144 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">Skills & Technologies</h2>
-                <p class="section-subtitle">Technologies I work with</p>
+                <p class="section-subtitle"><i class="fas fa-tools"></i> My technical expertise across the stack</p>
             </div>
-            <div class="skills-grid">
-                {% for category, skills in data.skills.items() %}
-                <div class="skill-category">
-                    <h3 class="skill-category-title">{{ category.title() }}</h3>
+            
+            <!-- Skills Categories -->
+            <div class="skills-container">
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="skill-category-title">Programming Languages</h3>
+                    </div>
                     <div class="skill-tags">
-                        {% for skill in skills %}
+                        {% for skill in data.skills.programming %}
                         <span class="skill-tag">{{ skill }}</span>
                         {% endfor %}
                     </div>
                 </div>
-                {% endfor %}
+
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3 class="skill-category-title">Cloud & DevOps</h3>
+                    </div>
+                    <div class="skill-tags">
+                        {% for skill in data.skills.cloud_devops %}
+                        <span class="skill-tag">{{ skill }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h3 class="skill-category-title">Frameworks & Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        {% for skill in data.skills.frameworks_tools %}
+                        <span class="skill-tag">{{ skill }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3 class="skill-category-title">Databases</h3>
+                    </div>
+                    <div class="skill-tags">
+                        {% for skill in data.skills.databases %}
+                        <span class="skill-tag">{{ skill }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="skill-category-title">Security & Monitoring</h3>
+                    </div>
+                    <div class="skill-tags">
+                        {% for skill in data.skills.security_monitoring %}
+                        <span class="skill-tag">{{ skill }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h3 class="skill-category-title">Development Practices</h3>
+                    </div>
+                    <div class="skill-tags">
+                        {% for skill in data.skills.development_practices %}
+                        <span class="skill-tag">{{ skill }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Summary Stats -->
+            <div class="skills-stats">
+                <div class="skills-stat-item">
+                    <div class="skills-stat-number">5+</div>
+                    <div class="skills-stat-label">Years Experience</div>
+                </div>
+                <div class="skills-stat-item">
+                    <div class="skills-stat-number">10+</div>
+                    <div class="skills-stat-label">Technologies Mastered</div>
+                </div>
+                <div class="skills-stat-item">
+                    <div class="skills-stat-number">100+</div>
+                    <div class="skills-stat-label">Projects Completed</div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
+    <!-- Projects CTA Section -->
+    <section id="projects" class="projects-cta">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Featured Projects</h2>
-                <p class="section-subtitle">Some of my recent work</p>
-            </div>
-            <div class="projects-grid">
-                {% for project in data.projects %}
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3 class="project-title">{{ project.name }}</h3>
-                        <div class="project-links">
-                            <a href="{{ project.github }}" target="_blank" rel="noopener" class="project-link">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="{{ project.demo }}" target="_blank" rel="noopener" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
+            <div class="projects-cta-content">
+                <div class="projects-cta-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h2 class="projects-cta-title">Check Out My Projects</h2>
+                <p class="projects-cta-description">
+                    Explore my portfolio of web applications, mobile games, and full-stack projects. 
+                    See detailed case studies, live demos, and the technologies I've used to bring ideas to life.
+                </p>
+                <div class="projects-cta-stats">
+                    <div class="cta-stat">
+                        <div class="cta-stat-number">{{ data.projects|length }}+</div>
+                        <div class="cta-stat-label">Featured Projects</div>
                     </div>
-                    <p class="project-description">{{ project.description }}</p>
-                    <div class="project-technologies">
-                        {% for tech in project.technologies %}
-                        <span class="tech-tag">{{ tech }}</span>
-                        {% endfor %}
+                    <div class="cta-stat">
+                        <div class="cta-stat-number">10+</div>
+                        <div class="cta-stat-label">Technologies Used</div>
+                    </div>
+                    <div class="cta-stat">
+                        <div class="cta-stat-number">1000+</div>
+                        <div class="cta-stat-label">Hours of Development</div>
                     </div>
                 </div>
-                {% endfor %}
+                <a href="/projects" class="projects-cta-button">
+                    <span>View All Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
             </div>
         </div>
     </section>
@@ -237,7 +329,7 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">Education</h2>
-                <p class="section-subtitle">My academic background</p>
+                <p class="section-subtitle"><i class="fas fa-graduation-cap"></i> My academic background</p>
             </div>
             {% for edu in data.education %}
             <div class="education-item">
@@ -269,8 +361,8 @@
     <section id="contact" class="contact">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Let's work together</p>
+                <h2 class="section-title contact-title-highlight">Get In Touch</h2>
+                <p class="section-subtitle"><i class="fas fa-handshake"></i> Let's work together</p>
             </div>
             <div class="contact-content">
                 <div class="contact-info">
@@ -285,11 +377,11 @@
                     </div>
                     <div class="contact-item">
                         <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
+                            <i class="fab fa-linkedin"></i>
                         </div>
                         <div class="contact-details">
-                            <h4>Phone</h4>
-                            <a href="tel:{{ data.phone }}">{{ data.phone }}</a>
+                            <h4>LinkedIn</h4>
+                            <a href="{{ data.linkedin }}" target="_blank" rel="noopener">Connect with me</a>
                         </div>
                     </div>
                     <div class="contact-item">
